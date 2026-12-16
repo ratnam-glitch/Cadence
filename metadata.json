@@ -1,0 +1,8 @@
+{
+  "name": "Cadence",
+  "description": "Studio-grade text-to-speech workbench for expressive single-speaker narration, voice direction, and multi-speaker dialogue synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
